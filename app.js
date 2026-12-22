@@ -21,9 +21,12 @@ function App() {
         { id: 3, name: 'IBO Player', url: 'https://iboplayer.com/device/login' },
         { id: 4, name: 'BOB Player', url: 'https://bobplayer.com/login' },
         { id: 5, name: 'Quick Player', url: 'https://quickplayer.app/#/login' },
-        { id: 7, name: 'Fun Play', url: 'https://funplays.app/#/login' },
-        { id: 6, name: 'Clouddy', url: '*' },
-        { id: 6, name: 'TNT PLAYER PRO', url: '*' }
+        { id: 6, name: 'PlaySim Pro', url: 'https://playsimproapp.com/my/login' },
+        { id: 7, name: 'Fun Play Pro', url: 'https://funpro.my/#gerenciar' },
+        { id: 8, name: 'Big Player', url: 'https://bigplayer.life/login' },
+        { id: 9, name: 'Virginia Player', url: 'https://virginia-player.com/device/login' },
+        { id: 10, name: 'Clouddy', url: '*' },
+        { id: 11, name: 'TNT PLAYER PRO', url: '*' }
       ];
     } catch (e) {
       return [];
